@@ -4,9 +4,9 @@
 - `wmb_food_delivery_admin` — Admin panel (Flutter)
 - `wmb_food_delivery_client` — Customer-facing app (Flutter)
 
-> Demo: A demo video `demo.mp4` should be placed in the repository root. You can embed it in GitHub README like this:
+> **Demo:** A demo video `demo.mp4` is included in the repository root. If the video doesn't display inline on GitHub, click the link below to open it in your browser — GitHub may not render HTML5 `<video>` tags inside README files.
 >
-> <video src="./demo.mp4" controls width="720">Your browser does not support the video tag.</video>
+> ▶️ **Watch demo (MP4):** [demo.mp4](./demo.mp4)
 
 ---
 
