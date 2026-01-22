@@ -4,8 +4,8 @@
 - `wmb_food_delivery_admin` — Admin panel (Flutter)
 - `wmb_food_delivery_client` — Customer-facing app (Flutter)
 
-> **Demo:** A demo video `demo.mp4` is included in the repository root. If the video doesn't display inline on GitHub, click the link below to open it in your browser — GitHub may not render HTML5 `<video>` tags inside README files.
->
+> **Demo:** A demo video `demo.mp4` is included in the repository root.
+
 > ▶️ **Watch demo (MP4):** [demo.mp4](./demo.mp4)
 
 ---
